@@ -1,0 +1,271 @@
+.listzen-postmeta-container,
+.listzen-postmeta-repeater {
+    width: 100%
+}
+
+.listzen-postmeta-container {
+    width: 100%;
+    background: #f6f6f6;
+    padding: 30px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+#side-sortables .listzen-postmeta-container,
+.editor-sidebar__panel .listzen-postmeta-container {
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+#side-sortables .listzen-postmeta-container :is(table, tr),
+.editor-sidebar__panel .listzen-postmeta-container :is(table, tr) {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+#side-sortables .listzen-postmeta-container .listzen-meta-field,
+.editor-sidebar__panel .listzen-postmeta-container .listzen-meta-field {
+    min-width: inherit !important;
+    max-width: inherit !important;
+    width: 100%;
+}
+#side-sortables .listzen-postmeta-container :is(th, td),
+.editor-sidebar__panel .listzen-postmeta-container :is(th, td) {
+    width: 100% !important;
+    margin: 0;
+    line-height: 1;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: flex;
+}
+
+.listzen-postmeta-container th,
+.listzen-postmeta-container td {
+    padding-bottom: 15px;
+    padding-top: 5px;
+    vertical-align: middle;
+}
+
+.listzen-postmeta-container th {
+    text-align: left;
+    width: 25%;
+}
+
+.listzen-postmeta-container td {
+    width: 75%;
+}
+
+.listzen-postmeta-container input[type="text"],
+.listzen-postmeta-container textarea {
+    width: 100%;
+    max-width: 800px;
+}
+
+.listzen-postmeta-container textarea {
+    height: 70px;
+}
+
+.listzen-postmeta-container .listzen-meta-field {
+    min-width: 300px;
+    border-radius: 0;
+    min-height: 36px;
+}
+
+.listzen-postmeta-radio {
+    padding-right: 15px;
+}
+
+.listzen-postmeta-radio input {
+    margin: 0;
+}
+
+.listzen-postmeta-desc {
+    font-size: 12px;
+    font-style: italic;
+    padding-top: 5px;
+}
+
+.listzen_metabox_image {
+    overflow: hidden;
+    position: relative;
+}
+
+a.listzen_remove_image {
+    color: #F00 !important;
+    border-color: #F00 !important;
+}
+
+.listzen_metabox_image .listzen_upload_image,
+.listzen_metabox_image .listzen_remove_image,
+.listzen_metabox_image .custom_preview_image {
+    display: inline-block;
+    margin: 0 10px 0 0;
+    vertical-align: middle;
+
+}
+
+.listzen_metabox_image .listzen_upload_image {
+    float: left;
+    background: #2271b1 !important;
+    color: #fff !important;
+}
+
+.listzen_metabox_image .listzen_upload_image:active {
+    vertical-align: middle;
+}
+
+.listzen_metabox_image .custom_preview_image {
+    max-height: 50px;
+    max-width: 170px;
+}
+
+.listzen_metabox_file .listzen_upload_file,
+.listzen_metabox_file .listzen_remove_file,
+.listzen_metabox_file .custom_preview_file {
+    display: inline-block;
+    margin: 0 10px 0 0;
+    vertical-align: middle;
+}
+
+.listzen_metabox_file .listzen_upload_file:active {
+    vertical-align: middle;
+}
+
+.listzen_metabox_file .custom_preview_file {
+    background-color: #333;
+    color: #fff;
+    padding: 5px;
+    margin-top: 8px;
+    display: block;
+}
+
+.listzen_metabox_file .listzen_remove_file_wrap {
+    display: inline;
+}
+
+.listzen_metabox_gallery .custom_preview_images img {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 80px;
+    margin-right: 10px;
+    padding: 5px;
+    width: 80px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+/* Side */
+#side-sortables .listzen-postmeta-container {
+    table-layout: fixed;
+}
+
+#side-sortables .listzen-postmeta-radio {
+    display: block;
+    padding-right: 0;
+}
+
+#side-sortables .listzen_metabox_image .listzen_upload_image,
+#side-sortables .listzen_metabox_image .listzen_remove_image,
+#side-sortables .listzen_metabox_image .custom_preview_image {
+    display: block;
+    margin: 0 0 10px 0;
+    vertical-align: middle;
+}
+
+#side-sortables .listzen_metabox_image .listzen_remove_image {
+    display: inline-block;
+}
+
+#side-sortables .listzen-postmeta-container th {
+    overflow: hidden;
+    padding-right: 4px;
+    width: 30%;
+}
+
+#side-sortables .listzen-postmeta-container td {
+    width: 70%;
+}
+
+/* repeater */
+.listzen-postmeta-repeater-wrap {
+    border: 1px solid #ddd;
+    padding: 15px !important;
+}
+
+.listzen-postmeta-repeater-wrap .listzen-postmeta-repeater:first-child {
+    display: none;
+}
+
+.listzen-postmeta-repeater {
+    border: 1px solid #e3e3e3;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.listzen-postmeta-repeater td {
+    position: relative;
+}
+
+.listzen-postmeta-repeater-addmore {
+    text-align: right;
+}
+
+.listzen-postmeta-repeater-addmore button {
+    background-color: #337ab7;
+    border: medium none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 0;
+    padding: 6px 12px;
+}
+
+.listzen-postmeta-repeater-addmore button:hover {
+    background-color: #286090;
+}
+
+.listzen-postmeta-repeater-close {
+    bottom: 0;
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+}
+
+.listzen-postmeta-repeater-close:after {
+    content: "\f153";
+    font: normal 16px/20px dashicons;
+}
+
+/* Widget Fields */
+.listzen-widget-field {
+    margin: 13px 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.listzen-widget-field label {
+    display: block;
+    margin-bottom: 3px;
+}
+
+.listzen-widget-field .desc {
+    color: #777;
+    font-style: italic;
+    font-size: 12px;
+}
+
+.listzen-widget-field .listzen_metabox_image .custom_preview_image {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.listzen-widget-field select {
+    width: 100%;
+}
+
+
+#listzen_el_builder_settings th,
+#listzen_el_builder_settings .listzen-postmeta-container {
+    background: #FFF;
+}

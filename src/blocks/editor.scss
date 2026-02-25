@@ -1,0 +1,23 @@
+.listzen-inspector-pannel {
+    .listzen-color-panel {
+        margin-bottom: 15px;
+
+        div {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        > div {
+            border-top: none !important;
+        }
+    }
+
+    .pannel-section-title {
+        font-size: 13px;
+        text-transform: uppercase;
+        font-weight: bold;
+        padding: 0 0 2px;
+        color: var(--wp-admin-theme-color, #3858e9);
+        border-bottom: 1px solid;
+    }
+}

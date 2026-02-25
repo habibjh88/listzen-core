@@ -1,0 +1,419 @@
+[
+  {
+    "key": "rtcl_general_settings",
+    "value": {
+      "include_results_from": [
+        "child_categories",
+        "child_locations"
+      ],
+      "listing_duration": "15",
+      "delete_expired_listings": "15",
+      "renew": "no",
+      "new_listing_status": "pending",
+      "edited_listing_status": "pending",
+      "redirect_new_listing": "submission",
+      "redirect_update_listing": "submission",
+      "has_favourites": "yes",
+      "compare_limit": "3",
+      "location_type": "local",
+      "ls_section": "",
+      "enable_quick_view": "yes",
+      "enable_compare": "yes",
+      "enable_mark_as_sold": "yes",
+      "rss_feed_number": "10",
+      "redirect_new_listing_custom": "",
+      "redirect_update_listing_custom": "",
+      "pending_listing_status_after_promotion": "no",
+      "note_section": "",
+      "admin_note_to_users": ""
+    }
+  },
+  {
+    "key": "rtcl_general_listing_label_settings",
+    "value": {
+      "new_listing_label": "New",
+      "new_listing_threshold": 3,
+      "popular_listing_threshold": 1000,
+      "popular_listing_label": "Popular",
+      "listing_featured_label": "Featured"
+    }
+  },
+  {
+    "key": "rtcl_general_location_settings",
+    "value": {
+      "location_type": "local",
+      "location_level_first": "State",
+      "location_level_second": "City",
+      "location_level_third": "Town"
+    }
+  },
+  {
+    "key": "rtcl_general_currency_settings",
+    "value": {
+      "currency": "USD",
+      "currency_position": "right",
+      "currency_thousands_separator": ",",
+      "currency_decimal_separator": "."
+    }
+  },
+  {
+    "key": "rtcl_general_social_share_settings",
+    "value": {
+      "social_services": [
+        "facebook",
+        "twitter"
+      ],
+      "social_pages": [
+        "listing"
+      ]
+    }
+  },
+  {
+    "key": "rtcl_archive_listing_settings",
+    "value": {
+      "listings_per_page": "10",
+      "default_view": "grid",
+      "orderby": "date",
+      "order": "desc",
+      "taxonomy_orderby": "",
+      "taxonomy_order": "asc",
+      "display_options": [
+        "featured",
+        "new",
+        "category",
+        "location",
+        "price",
+        "top",
+        "bump_up",
+        "author_image",
+        "rating",
+        "phone_number"
+      ],
+      "listing_top_per_page": "2",
+      "listing_section": "",
+      "listings_per_row": {
+        "desktop": "3",
+        "tablet": "2",
+        "mobile": "1"
+      },
+      "listing_enable_top_listing": "yes",
+      "enable_archive_map": "no"
+    }
+  },
+  {
+    "key": "rtcl_single_listing_settings",
+    "value": {
+      "related_posts_per_page": "4",
+      "has_report_abuse": "yes",
+      "has_contact_form": "yes",
+      "detail_page_sidebar_position": "right",
+      "display_options_detail": [
+        "date",
+        "user",
+        "user_link",
+        "views",
+        "featured",
+        "new",
+        "category",
+        "location",
+        "ad_type",
+        "price",
+        "price_type",
+        "address",
+        "zipcode",
+        "popular",
+        "top",
+        "bump_up",
+        "membership_badge",
+        "store_owner_badge"
+      ],
+      "listings_section": "",
+      "has_comment_form": "yes",
+      "enable_review_rating": "yes",
+      "enable_update_rating": "yes",
+      "registered_only": "",
+      "disable_single_listing": "no",
+      "single_listing_logged_in": "no",
+      "disable_gallery_slider": "no",
+      "disable_gallery_zoom": "no",
+      "disable_gallery_photoswipe": "no",
+      "disable_gallery_video": "no",
+      "has_compare_icon": "yes",
+      "has_print_icon": "yes",
+      "has_bookmark_icon": "yes"
+    }
+  },
+  {
+    "key": "rtcl_moderation_settings",
+    "value": {
+      "text_editor": "wp_editor",
+      "enable_business_hours": "no",
+      "enable_social_profiles": "no",
+      "maximum_images_per_listing": 5,
+      "image_edit_cap": "yes"
+    }
+  },
+  {
+    "key": "rtcl_payment_settings",
+    "value": {
+      "payment": "yes",
+      "use_https": "no",
+      "currency": "USD",
+      "currency_position": "right",
+      "currency_thousands_separator": ",",
+      "currency_decimal_separator": "."
+    }
+  },
+  {
+    "key": "rtcl_payment_offline",
+    "value": {
+      "enabled": "yes",
+      "title": "Direct Bank Transfer",
+      "description": "Make your payment directly in our bank account. Please use your Order ID as payment reference. Your order won&#039;t get approved until the funds have cleared in our account.",
+      "instructions": "Make your payment directly in our bank account. Please use your Order ID as payment reference. Your order won&#039;t get approved until the funds have cleared in our account.\nAccount details :\n\t\t\nAccount Name : YOUR ACCOUNT NAME\nAccount Number : YOUR ACCOUNT NUMBER\nBank Name : YOUR BANK NAME\n\t\t\nIf we don&#039;t receive your payment within 48 hrs, we will cancel the order."
+    }
+  },
+  {
+    "key": "rtcl_email_settings",
+    "value": {
+      "from_name": "ListZen",
+      "from_email": "techlabpro28@gmail.com",
+      "admin_notice_emails": "techlabpro28@gmail.com",
+      "email_type": "html"
+    }
+  },
+  {
+    "key": "rtcl_email_notifications_settings",
+    "value": {
+      "notify_admin": [
+        "register_new_user",
+        "listing_submitted",
+        "order_created",
+        "payment_received"
+      ],
+      "notify_users": [
+        "listing_submitted",
+        "listing_published",
+        "listing_renewal",
+        "listing_expired",
+        "remind_renewal",
+        "order_created",
+        "order_completed"
+      ]
+    }
+  },
+  {
+    "key": "rtcl_email_templates_settings",
+    "value": {
+      "listing_submitted_subject": "[{site_title}] {listing_title} - is received",
+      "listing_submitted_heading": "Your listing is received",
+      "listing_published_subject": "[{site_title}] {listing_title} - is published",
+      "listing_published_heading": "Your listing is published",
+      "renewal_email_threshold": 3,
+      "renewal_subject": "[{site_name}] {listing_title} - Expiration notice",
+      "renewal_heading": "Expiration notice",
+      "expired_subject": "[{site_title}] {listing_title} - Expiration notice",
+      "expired_heading": "Expiration notice",
+      "renewal_reminder_threshold": 3,
+      "renewal_reminder_subject": "[{site_title}] {listing_title} - Renewal reminder",
+      "renewal_reminder_heading": "Renewal reminder",
+      "order_created_subject": "[{site_title}] #{order_number} Thank you for your order",
+      "order_created_heading": "New Order: #{order_number}",
+      "order_completed_subject": "[{site_title}] : #{order_number} Order is completed.",
+      "order_completed_heading": "Payment is completed: #{order_number}",
+      "contact_subject": "[{site_title}] Contact via {listing_title}",
+      "contact_heading": "Thank you for mail"
+    }
+  },
+  {
+    "key": "rtcl_account_settings",
+    "value": {
+      "enable_myaccount_registration": "yes",
+      "verify_max_resend_allowed": 5
+    }
+  },
+  {
+    "key": "rtcl_style_settings",
+    "value": {
+      "primary": "#fa350c",
+      "link": "#111111",
+      "link_hover": "#fa350c",
+      "button": "#fa350c",
+      "button_hover": "#d80a0a",
+      "button_text": "#ffffff",
+      "sidebar_width": {
+        "size": "300",
+        "unit": "px"
+      },
+      "gs_section": "",
+      "button_hover_text": "",
+      "lbl_section": "",
+      "new": "",
+      "new_text": "",
+      "feature": "#ffa207",
+      "feature_text": "",
+      "top": "#fe576d",
+      "top_text": "",
+      "popular": "",
+      "popular_text": "",
+      "bump_up": "",
+      "bump_up_text": "",
+      "misc_section": "",
+      "container_class": ""
+    }
+  },
+  {
+    "key": "rtcl_misc_media_settings",
+    "value": {
+      "image_size_gallery": {
+        "width": "1920",
+        "height": "700"
+      },
+      "image_size_gallery_thumbnail": {
+        "width": "300",
+        "height": "300",
+        "crop": "yes"
+      },
+      "image_size_thumbnail": {
+        "width": "400",
+        "height": "400",
+        "crop": "yes"
+      },
+      "image_allowed_type": [
+        "png",
+        "jpg",
+        "jpeg",
+        "webp"
+      ],
+      "image_allowed_memory": "2",
+      "store_banner_size": {
+        "width": "992",
+        "height": "300",
+        "crop": "yes"
+      },
+      "store_logo_size": {
+        "width": "200",
+        "height": "200",
+        "crop": "yes"
+      },
+      "img_gallery_section": "",
+      "placeholder_image": 0
+    }
+  },
+  {
+    "key": "rtcl_misc_map_settings",
+    "value": {
+      "has_map": "yes",
+      "map_type": "osm",
+      "map_zoom_level": 10,
+      "map_center": {
+        "address": "",
+        "lat": 0,
+        "lng": 0
+      },
+      "maxmind_database_prefix": "J6uKd8Eb3bJzUbnbZ5ePGIiOBnqQzRWI"
+    }
+  },
+  {
+    "key": "rtcl_chat_settings",
+    "value": {
+      "enable": "yes",
+      "unread_message_email": "yes",
+      "remove_inactive_conversation_duration": 30
+    }
+  },
+  {
+    "key": "rtcl_advanced_settings",
+    "value": {
+      "template_base": "rtcl_template",
+      "permalink": "listing",
+      "category_base": "listing-category",
+      "location_base": "listing-location",
+      "tag_base": "listing-tag",
+      "myaccount_listings_endpoint": "listings",
+      "myaccount_favourites_endpoint": "favourites",
+      "myaccount_chat_endpoint": "chat",
+      "myaccount_edit_account_endpoint": "edit-account",
+      "myaccount_payments_endpoint": "payments",
+      "myaccount_lost_password_endpoint": "lost-password",
+      "myaccount_logout_endpoint": "logout",
+      "checkout_submission_endpoint": "submission",
+      "checkout_promote_endpoint": "promote",
+      "checkout_payment_receipt_endpoint": "payment-receipt",
+      "checkout_payment_failure_endpoint": "payment-failure",
+      "myaccount_verify": "verify",
+      "myaccount_store_endpoint": "store",
+      "permalink_store": "store",
+      "store_category_base": "store-category",
+      "permalink_section": "",
+      "page_setup": "",
+      "account_endpoints": "",
+      "checkout_endpoints": "",
+      "checkout_membership_endpoint": "membership"
+    }
+  },
+  {
+    "key": "rtcl_membership_settings",
+    "value": {
+      "number_of_free_ads": "4",
+      "renewal_days_for_free_ads": "20",
+      "membership_section": "",
+      "enable": "yes",
+      "enable_store": "yes",
+      "stores_per_page": "12",
+      "stores_per_row": "4",
+      "enable_store_rating": "yes",
+      "new_store_status": "publish",
+      "enable_store_only_membership": "no",
+      "display_store_only_valid_membership": "no",
+      "enable_store_manager": "yes",
+      "renew_only_membership": "no",
+      "enable_free_ads": "yes",
+      "unlimited_free_ads_membership": "no",
+      "categories_of_free_ads": [
+        "11",
+        "8",
+        "9",
+        "15",
+        "10",
+        "12",
+        "13",
+        "14"
+      ]
+    }
+  },
+  {
+    "key": "rtcl_booking_settings",
+    "value": {
+      "general_section": "",
+      "booking_enable": "yes",
+      "booking_fee_label": "Booking Fee",
+      "instant_booking_label": "Instant Booking",
+      "booking_button_text": "Book Now",
+      "event_section": "",
+      "disable_event_type": "yes",
+      "avaiable_ticket_label": "Available Tickets",
+      "allowed_per_booking_label": "Tickets allowed per booking",
+      "service_section": "",
+      "disable_service_type": "yes",
+      "max_guest_label": "Maximum Number of Guests",
+      "schedule_label": "Schedule",
+      "pre_order_section": "",
+      "disable_pre_oder_type": "yes",
+      "pre_order_date_label": "Pre-Order Date",
+      "pre_order_available_date": "Available From",
+      "pre_order_available_volumn": "Available Volumn",
+      "allowed_per_order_label": "Maximum Order per booking",
+      "rent_section": "",
+      "disable_rent_type": "yes",
+      "payment_section": "",
+      "enable_booking_payment": "yes",
+      "available_payments": "",
+      "booking_account_endpoints": "",
+      "myaccount_booking_endpoint": "my-bookings",
+      "myaccount_all_booking_endpoint": "all-bookings",
+      "booking_endpoints": "",
+      "booking_confirmation_endpoint": "booking-confirmation"
+    }
+  }
+]
