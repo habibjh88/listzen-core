@@ -3,7 +3,7 @@
  * @package ListzenCore
  * Plugin Name:       Listzen Core
  * Description:       Listzen Theme Core Plugin.
- * Version:           1.0.1
+ * Version:           1.0.0
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Author:            RadiusTheme
