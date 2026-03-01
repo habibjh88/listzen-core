@@ -9,7 +9,7 @@ class ComposerStaticInitf9f59d1fc34eb53d5898d0d32535bfea
     public static $prefixLengthsPsr4 = array (
         'L' => 
         array (
-            'ListzenCore\\' => 14,
+            'ListzenCore\\' => 12,
         ),
     );
 

@@ -82,18 +82,6 @@ class OneClickDemoImport {
 				'screenshot'   => trailingslashit( LISTZEN_CORE_BASE_URL ) . 'assets/images/screenshots/5.webp',
 				'preview_link' => $base_url . 'home-5/',
 			],
-			'demo6' => [
-				'title'        => __( 'Home 6', 'listzen-core' ),
-				'page'         => __( 'Home 6', 'listzen-core' ),
-				'screenshot'   => trailingslashit( LISTZEN_CORE_BASE_URL ) . 'assets/images/screenshots/6.webp',
-				'preview_link' => $base_url . 'home-6/',
-			],
-			'demo7' => [
-				'title'        => __( 'Home 7', 'listzen-core' ),
-				'page'         => __( 'Home 7', 'listzen-core' ),
-				'screenshot'   => trailingslashit( LISTZEN_CORE_BASE_URL ) . 'assets/images/screenshots/7.webp',
-				'preview_link' => $base_url . 'home-7/',
-			],
 		];
 
 		$config      = [];
@@ -128,7 +116,7 @@ class OneClickDemoImport {
 		$this->set_elementor_settings();
 		//RTCL options updated early otherwise some settings can mistake during import.
 		$this->rtcl_options_before_migration();
-		$this->remove_old_ementor_active_kit();
+		$this->remove_old_elementor_active_kit();
 	}
 
 	/**
@@ -525,7 +513,7 @@ class OneClickDemoImport {
 	 *
 	 * @return $this
 	 */
-	private function remove_old_ementor_active_kit() {
+	private function remove_old_elementor_active_kit() {
 		// Get the ID of the default kit
 		global $wpdb;
 		$default_kit_id = $wpdb->get_var(
@@ -538,6 +526,7 @@ class OneClickDemoImport {
 		if ( $default_kit_id ) {
 			$wpdb->delete( $wpdb->postmeta, [ 'post_id' => $default_kit_id ] );
 			$wpdb->delete( $wpdb->posts, [ 'ID' => $default_kit_id ] );
+            delete_option( 'elementor_active_kit' );
 		}
     }
 	private function set_elementor_active_kit() {

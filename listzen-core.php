@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'LISTZEN_CORE' ) ) {
-	define( 'LISTZEN_CORE', '1.0.1' );
+	define( 'LISTZEN_CORE', '1.0.0' );
 	define( 'LISTZEN_CORE_PREFIX', 'listzen' );
 	define( 'LISTZEN_CORE_BASE_URL', plugin_dir_url( __FILE__ ) );
 	define( 'LISTZEN_CORE_BASE_DIR', plugin_dir_path( __FILE__ ) );
