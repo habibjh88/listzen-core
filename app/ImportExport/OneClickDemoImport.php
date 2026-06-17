@@ -40,6 +40,7 @@ class OneClickDemoImport {
 		add_filter( 'ocdi/after_import', [ $this, 'after_import' ] );
 		add_action( 'ocdi/before_widgets_import', [ $this, 'remove_default_widgets' ] );
 		add_filter( 'ocdi/disable_pt_branding', '__return_true' );
+		add_filter( 'ocdi/regenerate_thumbnails_in_content_import', '__return_false' );
 		add_action( 'init', [ $this, 'rewrite_flush_check' ] );
 		add_action( 'admin_footer', [ $this, 'footer_style' ] );
 	}
